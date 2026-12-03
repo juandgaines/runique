@@ -1,9 +1,9 @@
 plugins {
-    id("java-library")
-    alias(libs.plugins.jetbrains.kotlin.jvm)
+    alias(libs.plugins.runique.jvm.library)
+    alias(libs.plugins.runique.jvm.junit5)
 }
 
-java {
-    sourceCompatibility = JavaVersion.VERSION_17
-    targetCompatibility = JavaVersion.VERSION_17
+dependencies {
+    implementation(projects.core.domain)
+    implementation(libs.kotlinx.coroutines.core)
 }
